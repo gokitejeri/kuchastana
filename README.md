@@ -1,4 +1,5 @@
-# Vila Kuchastana — site estático
-Versão de temporada com fotos reais, mapa e consultas diretas. Apenas HTML, CSS, JavaScript e arquivos de imagem: sem Vercel, v0 ou Cloudflare no código.
-Esta branch é uma cópia de preparação: o domínio oficial continua no alojamento anterior. Não confundir com a branch principal ou com o deploy em produção. A cópia está marcada noindex enquanto é revisada.
-Janeiro e Carnaval ficam a consultar. Para migrar, confirmar hospedagem, domínio raiz e www, HTTPS, fotos, direções e aberturas do WhatsApp sem enviar mensagens.
+# Vila Kuchastana
+
+Site estático de temporada e venda, com fotos reais, calendário editorial e WhatsApp. Sem dependências de v0, Next.js ou de um provedor específico. A branch principal antiga não foi alterada.
+
+Natal e Carnaval: consulte datas e preços. Janeiro: consultas de 7 ou 15 noites. Réveillon: pacote de R$ 3.500 por cinco noites para duas pessoas. O calendário não garante disponibilidade.

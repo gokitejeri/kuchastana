@@ -108,3 +108,15 @@ details p{margin:.55rem 0 0;color:var(--body)}
  .ground .unit-photo{grid-row:2}.ground>div{grid-row:1}
  .mast nav{gap:.75rem}
 }
+
+.season-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr))}
+.property-sale .wrap{padding-block:clamp(2.1rem,6vw,4rem)}
+.property-sale p:not(.eyebrow){color:var(--body);max-width:43ch}
+.sale-card{padding:1.2rem;border:1px solid var(--line);border-radius:1.15rem;background:var(--paper)}
+.property-sale .sale-amount{font:400 clamp(2.25rem,4vw,3.7rem)/1 var(--display);letter-spacing:-.045em;color:var(--ink);margin:.1rem 0 .8rem}
+.old-anchor{display:block}
+@media(max-width:720px){
+ .mast nav a[href="#studio"]{display:none}
+ .mast nav{flex-wrap:wrap;justify-content:flex-end;gap:.12rem .62rem}
+ .mast nav a{white-space:nowrap}
+}
